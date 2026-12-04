@@ -1,142 +1,142 @@
 {
-  "updated": "2026-12-03T04:44:18Z",
+  "updated": "2026-12-04T05:47:59Z",
   "indices": [
     {
       "s": "IHSG",
-      "price": 5429.05,
-      "chg": -0.1
+      "price": 5395.94,
+      "chg": -0.32
     },
     {
       "s": "S&P 500",
-      "price": 7401.26,
-      "chg": 0.77
+      "price": 7405.98,
+      "chg": 0.02
     },
     {
       "s": "NASDAQ 100",
-      "price": 27367.56,
-      "chg": 1.12
+      "price": 27610.99,
+      "chg": 0.32
     },
     {
       "s": "DJIA",
-      "price": 51257.32,
-      "chg": 0.85
+      "price": 51156.87,
+      "chg": 0.43
     },
     {
       "s": "FTSE 100",
-      "price": 10924.1,
-      "chg": 2.14
+      "price": 10926.52,
+      "chg": 1.31
     },
     {
       "s": "NIKKEI 225",
-      "price": 61644.15,
-      "chg": 1.67
+      "price": 60017.2,
+      "chg": -2.59
     },
     {
       "s": "DAX 40",
-      "price": 25801.24,
-      "chg": 1.69
+      "price": 25812.68,
+      "chg": 0.99
     },
     {
       "s": "STOXX 50",
-      "price": 6210.59,
-      "chg": 1.19
+      "price": 6221.01,
+      "chg": 0.17
     },
     {
       "s": "CAC 40",
-      "price": 8359.09,
-      "chg": 1.72
+      "price": 8365.59,
+      "chg": 0.08
     },
     {
       "s": "HSI",
-      "price": 22472.38,
-      "chg": -1.44
+      "price": 22284.56,
+      "chg": -1.67
     },
     {
       "s": "SHANGHAI",
-      "price": 3667.94,
-      "chg": 0.0
+      "price": 3611.7,
+      "chg": -1.43
     },
     {
       "s": "KOSPI",
-      "price": 5514.27,
-      "chg": 4.35
+      "price": 5289.17,
+      "chg": -1.12
     },
     {
       "s": "TAIWAN",
-      "price": 42026.94,
-      "chg": 1.88
+      "price": 40945.95,
+      "chg": -2.61
     },
     {
       "s": "NIFTY 50",
-      "price": 25601.15,
-      "chg": -0.27
+      "price": 25785.25,
+      "chg": 0.53
     },
     {
       "s": "SENSEX",
-      "price": 83603.8,
-      "chg": -0.03
+      "price": 84032.83,
+      "chg": 0.8
     },
     {
       "s": "STI",
-      "price": 5016.74,
-      "chg": 0.36
+      "price": 5012.08,
+      "chg": 0.79
     },
     {
       "s": "KLCI",
-      "price": 1595.32,
-      "chg": -0.46
+      "price": 1583.76,
+      "chg": -0.77
     },
     {
       "s": "SET",
-      "price": 1477.56,
-      "chg": 1.41
+      "price": 1467.28,
+      "chg": -0.66
     },
     {
       "s": "PSEi",
-      "price": 5596.89,
-      "chg": 1.04
+      "price": 5571.64,
+      "chg": -1.26
     }
   ],
   "fx": [
     {
       "pair": "USD/IDR",
-      "price": 18428.99
+      "price": 18438.22
     },
     {
       "pair": "EUR/IDR",
-      "price": 19990.1
+      "price": 19951.94
     },
     {
       "pair": "JPY/IDR",
-      "price": 114.56
+      "price": 114.71
     },
     {
       "pair": "GBP/IDR",
-      "price": 23985.28
+      "price": 23917.85
     },
     {
       "pair": "CHF/IDR",
-      "price": 21705.25
+      "price": 21664.04
     },
     {
       "pair": "CNY/IDR",
-      "price": 2760.9
+      "price": 2762.91
     },
     {
       "pair": "CAD/IDR",
-      "price": 12943.44
+      "price": 12924.78
     },
     {
       "pair": "AUD/IDR",
-      "price": 12224.75
+      "price": 12208.89
     },
     {
       "pair": "SGD/IDR",
-      "price": 14239.47
+      "price": 14245.56
     },
     {
       "pair": "HKD/IDR",
-      "price": 2351.64
+      "price": 2353.65
     }
   ]
 }
