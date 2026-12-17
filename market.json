@@ -1,10 +1,10 @@
 {
-  "updated": "2026-12-16T22:43:55Z",
+  "updated": "2026-12-17T03:06:20Z",
   "indices": [
     {
       "s": "IHSG",
-      "price": 5076.01,
-      "chg": -0.87
+      "price": 5062.65,
+      "chg": -0.26
     },
     {
       "s": "S&P 500",
@@ -28,8 +28,8 @@
     },
     {
       "s": "NIKKEI 225",
-      "price": 58033.11,
-      "chg": -0.28
+      "price": 59525.08,
+      "chg": 2.57
     },
     {
       "s": "DAX 40",
@@ -48,23 +48,23 @@
     },
     {
       "s": "HSI",
-      "price": 21956.81,
-      "chg": -1.68
+      "price": 21881.97,
+      "chg": -1.1
     },
     {
       "s": "SHANGHAI",
-      "price": 3622.14,
-      "chg": -0.15
+      "price": 3619.92,
+      "chg": -0.06
     },
     {
       "s": "KOSPI",
-      "price": 5039.69,
-      "chg": -1.78
+      "price": 5147.55,
+      "chg": 2.74
     },
     {
       "s": "TAIWAN",
-      "price": 36866.52,
-      "chg": 2.12
+      "price": 38208.88,
+      "chg": 3.64
     },
     {
       "s": "NIFTY 50",
@@ -78,13 +78,13 @@
     },
     {
       "s": "STI",
-      "price": 4754.8,
-      "chg": -1.39
+      "price": 4691.96,
+      "chg": -1.42
     },
     {
       "s": "KLCI",
-      "price": 1512.68,
-      "chg": -0.65
+      "price": 1514.88,
+      "chg": 0.15
     },
     {
       "s": "SET",
@@ -93,50 +93,50 @@
     },
     {
       "s": "PSEi",
-      "price": 5522.55,
-      "chg": -1.46
+      "price": 5566.32,
+      "chg": 0.79
     }
   ],
   "fx": [
     {
       "pair": "USD/IDR",
-      "price": 18432.53
+      "price": 18392.4
     },
     {
       "pair": "EUR/IDR",
-      "price": 19825.52
+      "price": 19665.4
     },
     {
       "pair": "JPY/IDR",
-      "price": 113.87
+      "price": 113.46
     },
     {
       "pair": "GBP/IDR",
-      "price": 23666.07
+      "price": 23478.02
     },
     {
       "pair": "CHF/IDR",
-      "price": 21234.51
+      "price": 21084.53
     },
     {
       "pair": "CNY/IDR",
-      "price": 2748.13
+      "price": 2740.27
     },
     {
       "pair": "CAD/IDR",
-      "price": 12780.78
+      "price": 12715.16
     },
     {
       "pair": "AUD/IDR",
-      "price": 11866.0
+      "price": 11758.24
     },
     {
       "pair": "SGD/IDR",
-      "price": 14177.53
+      "price": 14111.07
     },
     {
       "pair": "HKD/IDR",
-      "price": 2352.83
+      "price": 2347.44
     }
   ]
 }
