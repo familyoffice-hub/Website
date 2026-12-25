@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24T22:08:11Z",
+  "updated": "2026-12-25T02:43:18Z",
   "indices": [
     {
       "s": "IHSG",
@@ -28,8 +28,8 @@
     },
     {
       "s": "NIKKEI 225",
-      "price": 60615.39,
-      "chg": 0.7
+      "price": 60340.03,
+      "chg": -0.45
     },
     {
       "s": "DAX 40",
@@ -53,8 +53,8 @@
     },
     {
       "s": "SHANGHAI",
-      "price": 3583.72,
-      "chg": 0.14
+      "price": 3580.64,
+      "chg": -0.09
     },
     {
       "s": "KOSPI",
@@ -100,43 +100,43 @@
   "fx": [
     {
       "pair": "USD/IDR",
-      "price": 18433.16
+      "price": 18428.69
     },
     {
       "pair": "EUR/IDR",
-      "price": 19683.11
+      "price": 19725.19
     },
     {
       "pair": "JPY/IDR",
-      "price": 113.92
+      "price": 113.8
     },
     {
       "pair": "GBP/IDR",
-      "price": 23507.12
+      "price": 23556.04
     },
     {
       "pair": "CHF/IDR",
-      "price": 21288.89
+      "price": 21349.15
     },
     {
       "pair": "CNY/IDR",
-      "price": 2746.53
+      "price": 2755.2
     },
     {
       "pair": "CAD/IDR",
-      "price": 12827.67
+      "price": 12842.34
     },
     {
       "pair": "AUD/IDR",
-      "price": 11978.75
+      "price": 12009.9
     },
     {
       "pair": "SGD/IDR",
-      "price": 14166.42
+      "price": 14185.54
     },
     {
       "pair": "HKD/IDR",
-      "price": 2352.44
+      "price": 2351.17
     }
   ]
 }
