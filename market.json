@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-25T10:02:35Z",
+  "updated": "2026-12-26T02:31:59Z",
   "indices": [
     {
       "s": "IHSG",
@@ -100,43 +100,43 @@
   "fx": [
     {
       "pair": "USD/IDR",
-      "price": 18428.69
+      "price": 18430.88
     },
     {
       "pair": "EUR/IDR",
-      "price": 19725.19
+      "price": 19720.69
     },
     {
       "pair": "JPY/IDR",
-      "price": 113.8
+      "price": 113.85
     },
     {
       "pair": "GBP/IDR",
-      "price": 23556.04
+      "price": 23570.98
     },
     {
       "pair": "CHF/IDR",
-      "price": 21349.15
+      "price": 21340.68
     },
     {
       "pair": "CNY/IDR",
-      "price": 2755.2
+      "price": 2755.57
     },
     {
       "pair": "CAD/IDR",
-      "price": 12842.34
+      "price": 12845.05
     },
     {
       "pair": "AUD/IDR",
-      "price": 12009.9
+      "price": 12018.05
     },
     {
       "pair": "SGD/IDR",
-      "price": 14185.54
+      "price": 14189.95
     },
     {
       "pair": "HKD/IDR",
-      "price": 2351.17
+      "price": 2351.41
     }
   ]
 }
