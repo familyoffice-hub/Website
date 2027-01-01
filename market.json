@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-31T18:31:19Z",
+  "updated": "2027-01-01T00:08:38Z",
   "indices": [
     {
       "s": "IHSG",
@@ -8,18 +8,18 @@
     },
     {
       "s": "S&P 500",
-      "price": 7234.69,
-      "chg": -2.15
+      "price": 7265.61,
+      "chg": -1.73
     },
     {
       "s": "NASDAQ 100",
-      "price": 27109.92,
-      "chg": -2.33
+      "price": 27264.36,
+      "chg": -1.77
     },
     {
       "s": "DJIA",
-      "price": 49336.57,
-      "chg": -2.22
+      "price": 49520.78,
+      "chg": -1.85
     },
     {
       "s": "FTSE 100",
@@ -100,43 +100,43 @@
   "fx": [
     {
       "pair": "USD/IDR",
-      "price": 18498.62
+      "price": 18496.74
     },
     {
       "pair": "EUR/IDR",
-      "price": 19614.55
+      "price": 19554.96
     },
     {
       "pair": "JPY/IDR",
-      "price": 113.86
+      "price": 113.66
     },
     {
       "pair": "GBP/IDR",
-      "price": 23509.03
+      "price": 23481.16
     },
     {
       "pair": "CHF/IDR",
-      "price": 21298.45
+      "price": 21200.61
     },
     {
       "pair": "CNY/IDR",
-      "price": 2771.16
+      "price": 2770.51
     },
     {
       "pair": "CAD/IDR",
-      "price": 12829.34
+      "price": 12808.0
     },
     {
       "pair": "AUD/IDR",
-      "price": 11975.04
+      "price": 11984.89
     },
     {
       "pair": "SGD/IDR",
-      "price": 14206.15
+      "price": 14193.11
     },
     {
       "pair": "HKD/IDR",
-      "price": 2359.21
+      "price": 2358.43
     }
   ]
 }
